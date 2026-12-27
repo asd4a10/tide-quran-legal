@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tide — Quran Memorization</title>
+  <style>
+    :root {
+      --bg: #F6F2EA;
+      --card: #FFFFFF;
+      --text: #102430;
+      --muted: #566B77;
+      --accent: #1F8A8C;
+      --border: #E2DBD0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #091520;
+        --card: #112233;
+        --text: #F0F6FA;
+        --muted: #93A9B8;
+        --accent: #2DD4BF;
+        --border: #1E364D;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.02em; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    a.btn {
+      display: inline-block;
+      margin: 6px 10px 6px 0;
+      padding: 12px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      background: var(--accent);
+      color: #fff;
+    }
+    a.btn.secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 1.5px solid var(--accent);
+    }
+    footer { text-align: center; font-size: 0.85rem; color: var(--muted); margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Tide</h1>
+      <p>Calm, streak-free Quran memorization and spaced-repetition revision for iPhone.</p>
+      <a class="btn" href="./privacy.html">Privacy Policy</a>
+      <a class="btn secondary" href="./support.html">Support &amp; Feedback</a>
+    </div>
+    <footer>&copy; 2026 Tide &middot; Contact: motivation.life555@gmail.com</footer>
+  </div>
+</body>
+</html>
